@@ -2,8 +2,8 @@
 # 用户安装：brew install --cask jason-jm/wavesubs/wavesubs
 # 每次发新版：改 version 与 sha256（release/SHA256SUMS.txt 里 DMG 那行）
 cask "wavesubs" do
-  version "1.0.9"
-  sha256 "5d2ceeb716666fca004fb2df98f5afb32004913725add0cf3a4828a8d53c29e6"
+  version "1.0.12"
+  sha256 "dc739b38a89417b30e374e232dc2699427d9c1284e1e5fd17bc329fa200094a3"
 
   url "https://github.com/jason-jm/wavesubs/releases/download/v#{version}/Wave.Subs-#{version}-arm64.dmg"
   name "Wave Subs"
